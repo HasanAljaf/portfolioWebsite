@@ -493,7 +493,16 @@ a:active {
   align-items: flex-start;
   gap: 1rem; /* 16px */
 }
+.project-list{
+  list-style: none;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* 16px */
+}
 .project-card{
+  background-color: var(--surface-light);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -504,6 +513,24 @@ a:active {
   border: 1px solid var(--divider-border);
 
   box-shadow: var(--shadow-sm);
+}
+.project-stack{
+  font-size: var(--fs-sm);
+  color: var(--muted-text);
+}
+/* Unbuilt project: dashed border and a non-clickable badge */
+.project-card--soon{
+  border-style: dashed;
+}
+.badge-soon{
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  font-size: var(--fs-sm);
+  color: var(--muted-text);
+  border: 1px solid var(--divider-border);
+  border-radius: 999px;
+  box-shadow: none;
+  cursor: default;
 }
 /* Skills subSection*/
 .skills-content{
