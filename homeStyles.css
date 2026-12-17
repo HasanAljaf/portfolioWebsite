@@ -40,8 +40,8 @@
   --divider-border: hsl(0, 0%, 85%);       /* subtle dividers */
 
   /* Shadows */
-  --shadow-color: rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.08);  
-  /*
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.05), 0 8px 20px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.05), 0 12px 28px rgba(0, 0, 0, 0.12);
 
   /* Type Scale (Perfect Fourth) */
   --fs-xs: 0.625rem;  /* ~10px */
@@ -133,16 +133,14 @@ a:active {
   height: 3.125rem;  /* 50px */
   border: none;
   border-radius: 0.5rem; /* 8px */
-  font: 1rem;
+  font-size: var(--fs-base);
 
   text-decoration: none;
   display: inline-flex;
   justify-content: center;
   align-items: center;
 
-  box-shadow:
-    0 2px 6px rgba(0, 0, 0, 0.05),
-    0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-sm);
   transition:
     background-color 0.25s ease,
     transform 0.25s ease,
@@ -151,9 +149,7 @@ a:active {
 .primary-button:hover{
   background-color: var(--button-primary-hover);
   transform: translateY(-0.125rem); /* -2px */
-  box-shadow:
-    0 4px 10px rgba(0, 0, 0, 0.05),
-    0 12px 28px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--shadow-md);
 }
 /* Lock primary button text color across all link states */
 .primary-button,
@@ -178,16 +174,14 @@ a:active {
   padding: 1.5rem;     /* 24px */
   height: 3.125rem;  /* 50px */
   border-radius: 0.5rem; /* 8px */
-  font: 1rem;
+  font-size: var(--fs-base);
 
   text-decoration: none;
   display: inline-flex; /* changed from flex */
   justify-content: center;
   align-items: center;
 
-  box-shadow:
-    0 2px 6px rgba(0, 0, 0, 0.05),
-    0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-sm);
 
   transition:
     background-color 0.25s ease,
@@ -198,9 +192,7 @@ a:active {
 .secondary-button:hover {
   background-color: var(--button-secondary-hover-bg);
   transform: translateY(-0.125rem); /* -2px */
-  box-shadow:
-    0 4px 10px rgba(0, 0, 0, 0.05),
-    0 12px 28px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--shadow-md);
 }
 
 /* Lock secondary button text color across all link states */
@@ -228,7 +220,7 @@ a:active {
   height: 2.5rem;                      /* 40px */
   border-radius: 0.5rem;               /* 8px */
   border: none;
-  font: 1rem;
+  font-size: var(--fs-base);
 
   background-color: var(--accent-one);
   color: var(--primary-background);
@@ -236,9 +228,7 @@ a:active {
   cursor: pointer;
   text-decoration: none;
 
-  box-shadow:
-    0 2px 6px rgba(0, 0, 0, 0.05),
-    0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-sm);
 
   transition:
     background-color 0.25s ease,
@@ -250,9 +240,7 @@ a:active {
 .accent-button:hover {
   background-color: var(--accent-one-hover);
   transform: translateY(-0.125rem);   /* -2px */
-  box-shadow:
-    0 4px 10px rgba(0, 0, 0, 0.05),
-    0 12px 28px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--shadow-md);
 }
 
 /* Lock text color across all link states */
@@ -303,6 +291,16 @@ a:active {
   height: 3px;
   background-color: var(--nav-text);
   transition: 0.3s;
+}
+/* Hamburger turns into an "X" while the menu is open */
+.menu-toggle.is-active .bar:nth-child(1){
+  transform: translateY(8px) rotate(45deg); /* 8px = bar height + gap */
+}
+.menu-toggle.is-active .bar:nth-child(2){
+  opacity: 0;
+}
+.menu-toggle.is-active .bar:nth-child(3){
+  transform: translateY(-8px) rotate(-45deg);
 }
 .logo{
   display: none;
@@ -413,7 +411,7 @@ a:active {
 
 /* Hero Section */
 .hero{
-  scroll-margin-top: 4rem; /* 64px */
+  scroll-margin-top: 4rem; /* 64px, height of the sticky nav */
 }
 .hero-content{
   width: 100%;
@@ -464,7 +462,7 @@ a:active {
 
 /* About Section */
 .about-me{
-  scroll-margin-top: 1rem; /* 48px */
+  scroll-margin-top: 4rem; /* 64px, height of the sticky nav */
 }
 .about-container{
   align-items: flex-start;
@@ -483,7 +481,7 @@ a:active {
 
 /* Projects Section */
 .projects{
-  scroll-margin-top: 1rem; /* 48px */
+  scroll-margin-top: 4rem; /* 64px, height of the sticky nav */
 }
 .projects-content{
   max-width: 100%;
@@ -504,9 +502,7 @@ a:active {
   border-radius: 0.5rem; /* 8px */
   border: 1px solid var(--divider-border);
 
-  box-shadow:
-  0 3px 6px rgba(0, 0, 0, 0.05),
-  0 8px 16px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-sm);
 }
 /* Skills subSection*/
 .skills-content{
@@ -522,24 +518,19 @@ a:active {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1rem; /* 16px */
-  
-  width: 15.625rem; /* 250px */
-  height: 9.375rem; /* 150px */
+  gap: 0.5rem; /* 8px */
+  padding: 1rem 1.25rem; /* 16px 20px */
+
+  width: 100%;
 
   background-color: var(--surface-light);
   border: 1px solid var(--divider-border);
   border-radius: 0.5rem; /* 8px */
 }
 .skills-group-title{
-  margin-left: 1.25rem; /* 20px */
-  margin-top: 0.625rem; /* 10px */
-
   font-weight: 500;
 }
 .fs-sm-p{
-  margin-left: 1.25rem; /* 20px */
-  
   font-size: var(--fs-sm);
   color: var(--muted-text);
 }
@@ -551,13 +542,16 @@ a:active {
     align-items: flex-start;
     justify-content: space-between;
   }
+  .skill-group{
+    max-width: 15.625rem; /* 250px */
+  }
 }
 /* End of Projects Section */
 
 
 /* Contact Section */
 .contact{
-  scroll-margin-top: 1rem; /* 48px */
+  scroll-margin-top: 4rem; /* 64px, height of the sticky nav */
 }
 .contact-container{
   align-items: flex-start;
@@ -582,13 +576,20 @@ a:active {
   flex-direction: column;
   gap: 0.375rem; /* 6px */
 }
-#name, #email{
+.inputField input{
+  font: inherit;
   padding: 1rem;
   height: 3.125rem;
   border: 1px solid var(--divider-border);
   border-radius: 5px;
 }
+.inputField input:focus-visible,
+.message-field:focus-visible {
+  outline: 2px solid var(--accent-one);
+  outline-offset: 2px;
+}
 .message-field{
+  font-family: inherit;
   height: 10rem; 
   
   padding: 0.75rem 1rem;
@@ -615,7 +616,6 @@ a:active {
     height: 2.5rem; /* 40px */
 
     cursor: pointer;
-    box-shadow: var(--shadow-color);
     transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 .social-icons svg:hover {
@@ -633,9 +633,7 @@ a:active {
   border: none;
   border-radius: 0.5rem;
   cursor: pointer;
-  box-shadow:
-    0 2px 6px rgba(0,0,0,0.05),
-    0 8px 20px rgba(0,0,0,0.08);
+  box-shadow: var(--shadow-sm);
   transition:
     background-color 0.25s ease,
     transform 0.25s ease,
@@ -644,9 +642,7 @@ a:active {
 #form-submit:hover {
   background-color: var(--button-primary-hover);
   transform: translateY(-0.125rem);
-  box-shadow:
-    0 4px 10px rgba(0,0,0,0.05),
-    0 12px 28px rgba(0,0,0,0.12);
+  box-shadow: var(--shadow-md);
 }
 /* End of Contact Section */
 
@@ -665,3 +661,17 @@ a:active {
   padding: 1rem; /* 32px */
 }
 /* End of Footer */
+
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+  .primary-button:hover,
+  .secondary-button:hover,
+  .accent-button:hover,
+  #form-submit:hover,
+  .social-icons svg:hover {
+    transform: none;
+  }
+}
