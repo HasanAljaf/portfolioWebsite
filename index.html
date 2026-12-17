@@ -3,12 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+    <title>Hasan Aljaf | Software Developer</title>
 
+    <meta name="description" content="Hasan Aljaf, a Software Engineering student who builds web apps with TypeScript, React and Next.js.">
     <meta name="author" content="Hasan Aljaf">
-    <meta name="language" content="english">
-    <meta name="format-detection" content="telephone=yes">
-    <meta name="HandheldFriendly" content="true">
 
     <link rel="stylesheet" href="/homeStyles.css">
 
@@ -17,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!--Favicon-->
-    <link rel="icon" href="data:image/svg+xml,%3Csvg%20width='16px'%20height='16px'%20viewBox='0%200%2048%2048'%20xmlns='www.w3.org" type="image/svg+xml">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
 
     <script src="/main.js" defer></script>
@@ -26,15 +24,16 @@
 
     <!--Nav Bar-->
     <nav class="nav-bar">
-        <button class="menu-toggle" aria-label="Open Menu">
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
         </button>
-        
-        
-        <svg class="logo" width="100px" height="100px" viewBox="0 0 48.00 48.00" id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" fill="#ffffff" stroke="#ffffff" stroke-width="2.16" transform="matrix(1, 0, 0, 1, 0, 0)rotate(0)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="1.536"></g><g id="SVGRepo_iconCarrier"><defs><style>.cls-1{fill:none;stroke:#f5f5f5;stroke-linecap:round;stroke-linejoin:round;}</style></defs><path class="cls-1" d="M40.5,5.5H7.5a2,2,0,0,0-2,2v33a2,2,0,0,0,2,2h33a2,2,0,0,0,2-2V7.5A2,2,0,0,0,40.5,5.5Z"></path><line class="cls-1" x1="14.95" y1="10.5" x2="14.95" y2="37.5"></line><line class="cls-1" x1="33.05" y1="10.5" x2="33.05" y2="37.5"></line><line class="cls-1" x1="14.95" y1="23.95" x2="33.05" y2="23.95"></line></g></svg>
-        <ul class="nav-links">
+
+        <a class="logo" href="#Home" aria-label="Back to top">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 48.00 48.00" id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" fill="#ffffff" stroke="#ffffff" stroke-width="2.16" transform="matrix(1, 0, 0, 1, 0, 0)rotate(0)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="1.536"></g><g id="SVGRepo_iconCarrier"><defs><style>.cls-1{fill:none;stroke:#f5f5f5;stroke-linecap:round;stroke-linejoin:round;}</style></defs><path class="cls-1" d="M40.5,5.5H7.5a2,2,0,0,0-2,2v33a2,2,0,0,0,2,2h33a2,2,0,0,0,2-2V7.5A2,2,0,0,0,40.5,5.5Z"></path><line class="cls-1" x1="14.95" y1="10.5" x2="14.95" y2="37.5"></line><line class="cls-1" x1="33.05" y1="10.5" x2="33.05" y2="37.5"></line><line class="cls-1" x1="14.95" y1="23.95" x2="33.05" y2="23.95"></line></g></svg>
+        </a>
+        <ul class="nav-links" id="nav-menu">
             <li><a href="#Home">Home</a></li>
             <li><a href="#About">About</a></li>
             <li><a href="#Projects">Projects</a></li>
@@ -49,13 +48,13 @@
             <div class="hero-content">
                 <div class="hero-text">
                     <h1>Hasan Aljaf</h1>
-                    <h3><span class="highlight">Full-Stack Developer</span></h3>
+                    <p class="hero-role"><span class="highlight">Full-Stack Developer</span></p>
                     <p>I build modern, secure, and user-friendly web applications.</p>
                     <div class="buttons-container">
-                        <a href="#Projects" class="primary-button" rel="noopener noreferrer">
+                        <a href="#Projects" class="primary-button">
                             View My Work
                         </a>
-                        <a href="#Contact" class="secondary-button" rel="noopener noreferrer">
+                        <a href="#Contact" class="secondary-button">
                             Let's Connect
                         </a>
                     </div>
@@ -70,7 +69,7 @@
     <section id="About" class="about-me">
         <div class="container about-container">
             <div class="about-content">
-                <h1>About Me</h1>
+                <h2>About Me</h2>
                 <p>
                     I’m a full-stack software engineer in training who loves building elegant, secure, and responsive web experiences.
                     I’m currently a Freshman, pursuing my Bachelor’s degree in Software Engineering at Vermont State University 🎓, where I am developing 
@@ -91,7 +90,7 @@
     <section id="Projects" class="projects">
         <div class="container projects-container">
             <div class="projects-content">
-                <h1>Projects</h1>
+                <h2>Projects</h2>
                 <div class="project-card"> <!--Project 1-->
                     <h3>Writing Blog</h3> 
                     <p>HTML • CSS • JS • React</p>
@@ -158,7 +157,7 @@
     <section id="Contact" class="contact">
         <div class="container contact-container">
             <div class="contact-content">
-                <h1>Let's Connect</h1>
+                <h2>Let's Connect</h2>
                 <p id="form-bio">
                     I’m always open to discussing new <span class="highlight">opportunities</span>, <span class="highlight">collaborations</span>, 
                     or just talking about web development.
@@ -179,11 +178,11 @@
                     <div class="form-submit">
                         <input id="form-submit" type="submit">
                         <div class="social-icons">
-                            <a class="social-icon-link" href="https://www.linkedin.com/in/Hasan-Aljaf" target="_blank" rel="noopener noreferrer"> 
-                                <svg height="64px" width="64px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 291.319 291.319" xml:space="preserve" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path style="fill:#0E76A8;" d="M145.659,0c80.45,0,145.66,65.219,145.66,145.66s-65.21,145.659-145.66,145.659S0,226.1,0,145.66 S65.21,0,145.659,0z"></path> <path style="fill:#FFFFFF;" d="M82.079,200.136h27.275v-90.91H82.079V200.136z M188.338,106.077 c-13.237,0-25.081,4.834-33.483,15.504v-12.654H127.48v91.21h27.375v-49.324c0-10.424,9.55-20.593,21.512-20.593 s14.912,10.169,14.912,20.338v49.57h27.275v-51.6C218.553,112.686,201.584,106.077,188.338,106.077z M95.589,100.141 c7.538,0,13.656-6.118,13.656-13.656S103.127,72.83,95.589,72.83s-13.656,6.118-13.656,13.656S88.051,100.141,95.589,100.141z"></path> </g> </g></svg>
+                            <a class="social-icon-link" href="https://www.linkedin.com/in/Hasan-Aljaf" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <svg aria-hidden="true" focusable="false" height="64px" width="64px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 291.319 291.319" xml:space="preserve" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path style="fill:#0E76A8;" d="M145.659,0c80.45,0,145.66,65.219,145.66,145.66s-65.21,145.659-145.66,145.659S0,226.1,0,145.66 S65.21,0,145.659,0z"></path> <path style="fill:#FFFFFF;" d="M82.079,200.136h27.275v-90.91H82.079V200.136z M188.338,106.077 c-13.237,0-25.081,4.834-33.483,15.504v-12.654H127.48v91.21h27.375v-49.324c0-10.424,9.55-20.593,21.512-20.593 s14.912,10.169,14.912,20.338v49.57h27.275v-51.6C218.553,112.686,201.584,106.077,188.338,106.077z M95.589,100.141 c7.538,0,13.656-6.118,13.656-13.656S103.127,72.83,95.589,72.83s-13.656,6.118-13.656,13.656S88.051,100.141,95.589,100.141z"></path> </g> </g></svg>
                             </a> <!--Link to LinkedIn Account-->
-                            <a class="social-icon-link" href="https://github.com/SerialDeveloper02" target="_blank" rel="noopener noreferrer"> 
-                                <svg width="64px" height="64px" viewBox="0 -0.5 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>Github-color</title> <desc>Created with Sketch.</desc> <defs> </defs> <g id="Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="Color-" transform="translate(-700.000000, -560.000000)" fill="#3E75C3"> <path d="M723.9985,560 C710.746,560 700,570.787092 700,584.096644 C700,594.740671 706.876,603.77183 716.4145,606.958412 C717.6145,607.179786 718.0525,606.435849 718.0525,605.797328 C718.0525,605.225068 718.0315,603.710086 718.0195,601.699648 C711.343,603.155898 709.9345,598.469394 709.9345,598.469394 C708.844,595.686405 707.2705,594.94548 707.2705,594.94548 C705.091,593.450075 707.4355,593.480194 707.4355,593.480194 C709.843,593.650366 711.1105,595.963499 711.1105,595.963499 C713.2525,599.645538 716.728,598.58234 718.096,597.964902 C718.3135,596.407754 718.9345,595.346062 719.62,594.743683 C714.2905,594.135281 708.688,592.069123 708.688,582.836167 C708.688,580.205279 709.6225,578.054788 711.1585,576.369634 C710.911,575.759726 710.0875,573.311058 711.3925,569.993458 C711.3925,569.993458 713.4085,569.345902 717.9925,572.46321 C719.908,571.928599 721.96,571.662047 724.0015,571.651505 C726.04,571.662047 728.0935,571.928599 730.0105,572.46321 C734.5915,569.345902 736.603,569.993458 736.603,569.993458 C737.9125,573.311058 737.089,575.759726 736.8415,576.369634 C738.3805,578.054788 739.309,580.205279 739.309,582.836167 C739.309,592.091712 733.6975,594.129257 728.3515,594.725612 C729.2125,595.469549 729.9805,596.939353 729.9805,599.18773 C729.9805,602.408949 729.9505,605.006706 729.9505,605.797328 C729.9505,606.441873 730.3825,607.191834 731.6005,606.9554 C741.13,603.762794 748,594.737659 748,584.096644 C748,570.787092 737.254,560 723.9985,560" id="Github"> </path> </g> </g> </g></svg>
+                            <a class="social-icon-link" href="https://github.com/SerialDeveloper02" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <svg aria-hidden="true" focusable="false" width="64px" height="64px" viewBox="0 -0.5 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <defs> </defs> <g id="Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="Color-" transform="translate(-700.000000, -560.000000)" fill="#3E75C3"> <path d="M723.9985,560 C710.746,560 700,570.787092 700,584.096644 C700,594.740671 706.876,603.77183 716.4145,606.958412 C717.6145,607.179786 718.0525,606.435849 718.0525,605.797328 C718.0525,605.225068 718.0315,603.710086 718.0195,601.699648 C711.343,603.155898 709.9345,598.469394 709.9345,598.469394 C708.844,595.686405 707.2705,594.94548 707.2705,594.94548 C705.091,593.450075 707.4355,593.480194 707.4355,593.480194 C709.843,593.650366 711.1105,595.963499 711.1105,595.963499 C713.2525,599.645538 716.728,598.58234 718.096,597.964902 C718.3135,596.407754 718.9345,595.346062 719.62,594.743683 C714.2905,594.135281 708.688,592.069123 708.688,582.836167 C708.688,580.205279 709.6225,578.054788 711.1585,576.369634 C710.911,575.759726 710.0875,573.311058 711.3925,569.993458 C711.3925,569.993458 713.4085,569.345902 717.9925,572.46321 C719.908,571.928599 721.96,571.662047 724.0015,571.651505 C726.04,571.662047 728.0935,571.928599 730.0105,572.46321 C734.5915,569.345902 736.603,569.993458 736.603,569.993458 C737.9125,573.311058 737.089,575.759726 736.8415,576.369634 C738.3805,578.054788 739.309,580.205279 739.309,582.836167 C739.309,592.091712 733.6975,594.129257 728.3515,594.725612 C729.2125,595.469549 729.9805,596.939353 729.9805,599.18773 C729.9805,602.408949 729.9505,605.006706 729.9505,605.797328 C729.9505,606.441873 730.3825,607.191834 731.6005,606.9554 C741.13,603.762794 748,594.737659 748,584.096644 C748,570.787092 737.254,560 723.9985,560" id="Github"> </path> </g> </g> </g></svg>
                             </a> <!--Link to GitHub Account-->
                         </div>
                     </div>
@@ -194,13 +193,13 @@
     <!--End of Contact Section-->
 
     <!--Footer Section-->
-    <section class="footer">
+    <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p class="copy-rights">© 2025 Hasan Aljaf — Designed & built by me.</p>
+                <p class="copy-rights">&copy; <span id="year"></span> Hasan Aljaf. Designed and built by me.</p>
             </div>
         </div>
-    </section>
+    </footer>
     <!--End of Footer Section-->
 
 </body>

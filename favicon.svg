@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Background: --nav-footer-bg, hsl(210, 35%, 30%) -->
+  <rect width="48" height="48" rx="8" fill="#324d67"/>
+  <g fill="none" stroke="#f5f5f5" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.5,5.5H7.5a2,2,0,0,0-2,2v33a2,2,0,0,0,2,2h33a2,2,0,0,0,2-2V7.5A2,2,0,0,0,40.5,5.5Z"/>
+    <line x1="14.95" y1="10.5" x2="14.95" y2="37.5"/>
+    <line x1="33.05" y1="10.5" x2="33.05" y2="37.5"/>
+    <line x1="14.95" y1="23.95" x2="33.05" y2="23.95"/>
+  </g>
+</svg>
