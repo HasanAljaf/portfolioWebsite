@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+:root {
+  --accent: #1656ce;
+  --paper: #fafaf8;
+  --ink: #142132;
+  --muted: #516071;
+  --line: #d9dfe4;
+}
+/* Shared layout and responsive typography */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: auto;
+  width: min(1120px, 88%);
+  font:
+    16px 'DM Sans',
+    sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+a:hover,
+b,
+em,
+svg,
+small {
+  color: var(--accent);
+  font-style: normal;
+}
+body > header,
+footer,
+nav,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+body > header,
+footer {
+  justify-content: space-between;
+  padding: 24px 0;
+  font-size: 15px;
+}
+body > header,
+.row {
+  border-bottom: 1px solid var(--line);
+}
+nav {
+  font-weight: 600;
+}
+.hero {
+  padding: 80px 0;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
+  gap: 32px;
+}
+h1 {
+  font-size: clamp(48px, 8.6vw, 112px);
+  letter-spacing: -0.075em;
+  margin: 0;
+  line-height: 1.12;
+  font-weight: 600;
+}
+p {
+  color: var(--muted);
+  line-height: 1.55;
+  font-size: 19px;
+  margin: 0 0 24px;
+  max-width: 375px;
+}
+small {
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font: inherit;
+  border: none;
+}
+.btn:hover {
+  background: #103e96;
+  color: white;
+}
+h2 {
+  font-size: 34px;
+  letter-spacing: -0.045em;
+  margin: 0 0 24px;
+}
+h3 {
+  font-size: 23px;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+p {
+  max-width: 610px;
+}
+.hero p {
+  max-width: 375px;
+}
+.grid,
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.split,
+.next,
+#contact,
+footer {
+  border-top: 1px solid var(--line);
+  padding: 48px 0;
+}
+.split {
+  grid-template-columns: 2fr 3fr;
+}
+.row {
+  padding: 16px 0;
+  gap: 16px;
+}
+.row em {
+  margin-left: auto;
+  font-size: 24px;
+}
+.caption {
+  color: var(--muted);
+  margin-top: 12px;
+  font-size: 15px;
+}
+figure {
+  margin: 0;
+  background: #e2edff;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.85;
+  container-type: inline-size;
+  overflow: hidden;
+}
+figure.dark {
+  background: #dce3eb;
+}
+label {
+  display: block;
+  font-weight: 600;
+}
+input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbc6d4;
+  border-radius: 6px;
+  margin: 6px 0 16px;
+  font: inherit;
+}
+footer {
+  border-bottom: none;
+}
+.intro {
+  padding: 32px 0;
+}
+.intro h1 {
+  font-size: clamp(38px, 6vw, 76px);
+  letter-spacing: -0.055em;
+  margin: 24px 0;
+}
+.intro p {
+  margin: 16px 0;
+}
+main > figure {
+  max-width: 760px;
+  margin: 0 auto 48px;
+}
+.split p {
+  margin: 0;
+  font-size: 18px;
+}
+.split h2 {
+  margin: 0;
+}
+main[hidden] {
+  display: none;
+}
+@media (max-width: 800px) {
+  .hero,
+  .grid,
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 56px 0;
+    gap: 16px;
+  }
+  h1 {
+    font-size: 12vw;
+  }
+  nav {
+    gap: 12px;
+    font-size: 13px;
+  }
+  body > header {
+    gap: 6px;
+  }
+  svg {
+    width: 34px;
+  }
+  small {
+    font-size: 11px;
+  }
+  .split,
+  .next,
+  #contact {
+    padding: 32px 0;
+  }
+  .split {
+    gap: 16px;
+  }
+  h2 {
+    font-size: 27px;
+  }
+  h3 {
+    font-size: 19px;
+  }
+  .row {
+    gap: 10px;
+  }
+  p,
+  .split p {
+    font-size: 16px;
+  }
+  footer {
+    font-size: 13px;
+  }
+}
+.pair {
+  grid-template-columns: 72% 19%;
+  gap: 3%;
+  justify-content: center;
+}
+.pair img,
+.shots img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 5px 18px #17325218;
+}
+.shots {
+  margin-bottom: 48px;
+}
+#dashboard img {
+  cursor: zoom-in;
+}
+dialog {
+  border: 0;
+  padding: 0;
+  border-radius: 8px;
+  max-width: 96vw;
+}
+dialog img {
+  display: block;
+  max-width: 96vw;
+  max-height: 90vh;
+  cursor: zoom-out;
+}
+dialog::backdrop {
+  background: #102030bc;
+}
+.dark img {
+  width: 90%;
+  border-radius: 8px;
+}
+#emr img {
+  cursor: zoom-in;
+}
+.console {
+  align-items: start;
+}
+.console h3 {
+  margin-bottom: 16px;
+}
+#work {
+  margin-bottom: 56px;
+}
+a,
+.btn {
+  transition:
+    color 0.18s,
+    background-color 0.18s;
+}

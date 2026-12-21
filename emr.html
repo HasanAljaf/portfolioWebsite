@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Electronic Medical Record System | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="top">
+      <a aria-label="Home" href="index.html"
+        ><svg aria-label="HA" height="36" viewbox="0 0 54 36" width="54">
+          <path
+            d="M4 2V34M4 18H19M19 2V34M24 34L37 6L50 34M29 25H45"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="5"
+          ></path></svg
+      ></a>
+      <nav>
+        <a href="index.html#work">Projects</a
+        ><a href="index.html#about">About</a
+        ><a href="index.html#contact">Contact</a
+        ><!-- TODO Link résumé PDF here and in Contact. --><b
+          title="Placeholder"
+          >Résumé ↗</b
+        >
+      </nav>
+    </header>
+    <main id="emr">
+      <!-- 1. Introduction and repository -->
+      <header class="intro">
+        <a href="index.html#work">← All projects</a>
+        <h1>Electronic Medical Record System<em>.</em></h1>
+        <small>Java · Collections · File I/O</small>
+        <p>
+          A Java console application that simulates scheduling visits and
+          maintaining patient records with fictional data.
+        </p>
+        <a href="https://github.com/HasanAljaf/EMR-Java-Project"
+          ><b>View on GitHub ↗</b></a
+        >
+      </header>
+      <!-- 2. Featured visual -->
+      <figure class="dark">
+        <img alt="EMR main menu" src="assets/menu.svg" />
+      </figure>
+      <!-- 3. Key features -->
+      <section class="split">
+        <h2>Key features</h2>
+        <div>
+          <div class="row"><b>01</b>Patient and doctor lookup</div>
+          <div class="row"><b>02</b>Double-booking prevention</div>
+          <div class="row"><b>03</b>Medical history by patient</div>
+          <div class="row"><b>04</b>File storage between sessions</div>
+        </div>
+      </section>
+      <!-- 4. Supporting visuals -->
+      <div class="grid shots console">
+        <div>
+          <h3>Scheduling conflict</h3>
+          <img
+            alt="Double booking rejected for doctor D001"
+            src="assets/conflict.svg"
+          />
+        </div>
+        <div>
+          <h3>Patient history</h3>
+          <img
+            alt="Two medical records for patient P005"
+            src="assets/history.svg"
+          />
+        </div>
+      </div>
+      <!-- 5. What I learned -->
+      <section class="split">
+        <h2>What I learned</h2>
+        <div>
+          <p>
+            I applied abstraction, inheritance, polymorphism, and encapsulation
+            in Java to model patients and doctors. I also learned to save and
+            reload records from files, validate input, and handle errors such as
+            double bookings.
+          </p>
+        </div>
+      </section>
+      <!-- 6. Future plans -->
+      <section class="split">
+        <h2>What’s next</h2>
+        <div>
+          <p>
+            I plan to move patient and doctor information into a relational
+            database and handle scheduling through a shared API.
+          </p>
+        </div>
+      </section>
+      <!-- 7. Next project -->
+      <section class="next">
+        <a href="patient-dashboard.html"
+          ><small>Next project</small>
+          <h3>Patient Dashboard ↗</h3></a
+        >
+      </section>
+    </main>
+    <footer>© Hasan Aljaf<a href="#top">Back to top ↑</a></footer>
+    <dialog aria-label="Screenshot preview"></dialog>
+    <script src="gallery.js" defer></script>
+  </body>
+</html>

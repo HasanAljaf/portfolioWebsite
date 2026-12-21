@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patient Dashboard | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="top">
+      <a aria-label="Home" href="index.html"
+        ><svg aria-label="HA" height="36" viewbox="0 0 54 36" width="54">
+          <path
+            d="M4 2V34M4 18H19M19 2V34M24 34L37 6L50 34M29 25H45"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="5"
+          ></path></svg
+      ></a>
+      <nav>
+        <a href="index.html#work">Projects</a
+        ><a href="index.html#about">About</a
+        ><a href="index.html#contact">Contact</a
+        ><!-- TODO Link résumé PDF here and in Contact. --><b
+          title="Placeholder"
+          >Résumé ↗</b
+        >
+      </nav>
+    </header>
+    <main id="dashboard">
+      <!-- 1. Introduction and repository -->
+      <header class="intro">
+        <a href="index.html#work">← All projects</a>
+        <h1>Patient Dashboard<em>.</em></h1>
+        <small>Next.js · React · TypeScript · Tailwind CSS</small>
+        <p>
+          A mobile-first dashboard for managing appointments, tracking
+          medications and reviewing lab results using fictional data.
+        </p>
+        <a href="https://github.com/HasanAljaf/PatientDashboard"
+          ><b>View on GitHub ↗</b></a
+        >
+      </header>
+      <!-- 2. Featured visual -->
+      <figure class="pair">
+        <img alt="Desktop overview" src="assets/overview.png" /><img
+          alt="Mobile overview"
+          src="assets/mobile.png"
+        />
+      </figure>
+      <!-- 3. Key features -->
+      <section class="split">
+        <h2>Key features</h2>
+        <div>
+          <div class="row"><b>01</b>Profile and appointment overview</div>
+          <div class="row"><b>02</b>Appointment creation and editing</div>
+          <div class="row"><b>03</b>Medication list management</div>
+          <div class="row"><b>04</b>Lab results with status indicators</div>
+        </div>
+      </section>
+      <!-- 4. Supporting visuals -->
+      <div class="grid shots">
+        <img alt="Appointment Manager" src="assets/appointments.png" /><img
+          alt="Medication Manager"
+          src="assets/medications.png"
+        />
+      </div>
+      <!-- 5. What I learned -->
+      <section class="split">
+        <h2>What I learned</h2>
+        <div>
+          <p>
+            I learned to manage and preserve component state using React hooks,
+            conditionally render content based on the active tab, and lift state
+            to share data between sibling components. This allowed changes made
+            in one part of the dashboard to be reflected across others.
+          </p>
+        </div>
+      </section>
+      <!-- 6. Future plans -->
+      <section class="split">
+        <h2>What’s next</h2>
+        <div>
+          <p>
+            I plan to add sign-in so patients can see appointments booked by
+            their provider.
+          </p>
+        </div>
+      </section>
+      <!-- 7. Next project -->
+      <section class="next">
+        <a href="emr.html"
+          ><small>Next project</small>
+          <h3>Electronic Medical Record System ↗</h3></a
+        >
+      </section>
+    </main>
+    <footer>© Hasan Aljaf<a href="#top">Back to top ↑</a></footer>
+    <dialog aria-label="Screenshot preview"></dialog>
+    <script src="gallery.js" defer></script>
+  </body>
+</html>
