@@ -5,6 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Hasan Aljaf | Portfolio</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="contact.js" defer></script>
+    <style>
+      #contact-form [hidden] {
+        display: none;
+      }
+      #contact-form [aria-invalid='true'] {
+        border-color: #a32d2d;
+      }
+      #contact-form button {
+        cursor: pointer;
+      }
+      #contact-form button:disabled {
+        cursor: wait;
+        opacity: 0.75;
+      }
+      #contact-status {
+        margin-top: 12px;
+        color: var(--muted);
+      }
+      #contact-status[data-state='success'] {
+        color: #007457;
+      }
+      #contact-status[data-state='error'],
+      .field-error {
+        color: #a32d2d;
+      }
+      .field-error:not(:empty) {
+        margin: -8px 0 16px;
+        font-size: 0.9rem;
+      }
+    </style>
   </head>
   <body>
     <header id="top">
@@ -124,18 +155,61 @@
             Résumé ↗</b
           >
         </div>
-        <!-- TODO Add Formspree action URL before enabling submit. Add LinkedIn URL above. -->
-        <form method="post">
-          <label>Name<input name="name" required="" /></label
-          ><label>Email<input name="email" required="" type="email" /></label
-          ><label
-            >Message<textarea
-              name="message"
-              required=""
-              rows="3"
-            ></textarea></label
-          ><button class="btn" disabled="">Send message ↗</button>
-          <div class="caption">Preview only · Sending is disabled</div>
+        <form
+          id="contact-form"
+          action="https://formspree.io/f/xanrjyzq"
+          method="post"
+        >
+          <input
+            type="hidden"
+            name="_subject"
+            value="New message from hasanaljaf.com"
+          />
+          <input
+            type="text"
+            name="_gotcha"
+            tabindex="-1"
+            autocomplete="off"
+            hidden
+          />
+          <label for="sender">Name</label>
+          <input
+            id="sender"
+            name="name"
+            autocomplete="name"
+            required
+            maxlength="100"
+            aria-describedby="name-error"
+          />
+          <div id="name-error" class="field-error"></div>
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            maxlength="254"
+            aria-describedby="email-error"
+          />
+          <div id="email-error" class="field-error"></div>
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            maxlength="5000"
+            aria-describedby="message-error"
+          ></textarea>
+          <div id="message-error" class="field-error"></div>
+          <button type="submit" class="btn">Send message ↗</button>
+          <div
+            id="contact-status"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          ></div>
         </form>
       </section>
     </main>
