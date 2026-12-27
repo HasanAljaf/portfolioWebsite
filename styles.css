@@ -258,6 +258,15 @@ main[hidden] {
 .shots {
   margin-bottom: 48px;
 }
+/* Matches the <picture> breakpoint, where the tall mobile screenshots load */
+@media (max-width: 799px) {
+  .shots picture {
+    text-align: center;
+  }
+  .shots picture img {
+    width: min(80%, 280px);
+  }
+}
 #dashboard img {
   cursor: zoom-in;
 }

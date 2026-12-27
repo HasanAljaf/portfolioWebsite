@@ -21,10 +21,7 @@
         <a href="index.html#work">Projects</a
         ><a href="index.html#about">About</a
         ><a href="index.html#contact">Contact</a
-        ><!-- TODO Link résumé PDF here and in Contact. --><b
-          title="Placeholder"
-          >Résumé ↗</b
-        >
+        ><b title="Placeholder">Résumé ↗</b>
       </nav>
     </header>
     <main id="dashboard">
@@ -43,10 +40,8 @@
       </header>
       <!-- 2. Featured visual -->
       <figure class="pair">
-        <img alt="Desktop overview" src="assets/overview.png" /><img
-          alt="Mobile overview"
-          src="assets/mobile.png"
-        />
+        <img alt="Desktop overview" src="assets/overview.png" />
+        <img alt="Mobile overview" src="assets/overview_mobile.png" />
       </figure>
       <!-- 3. Key features -->
       <section class="split">
@@ -60,10 +55,16 @@
       </section>
       <!-- 4. Supporting visuals -->
       <div class="grid shots">
-        <img alt="Appointment Manager" src="assets/appointments.png" /><img
-          alt="Medication Manager"
-          src="assets/medications.png"
-        />
+        <picture>
+          <!-- Shown on screens 800px and wider -->
+          <source media="(min-width: 800px)" srcset="assets/appointments.png" />
+          <!-- Default Mobile view (799px and smaller) -->
+          <img alt="Appointment Manager" src="assets/appointments_mobile.png" />
+        </picture>
+        <picture>
+          <source media="(min-width: 800px)" srcset="assets/medications.png" />
+          <img alt="Medication Manager" src="assets/medications_mobile.png" />
+        </picture>
       </div>
       <!-- 5. What I learned -->
       <section class="split">
